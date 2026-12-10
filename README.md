@@ -26,4 +26,4 @@ The Waypoint Management System focuses on organizing and managing location-based
 
 ## Repository
 
-[View Source Code](https://github.com/SNEHA-S-J/waypoint_management_system)
+[View Source Code](https://github.com/SNEHA-S-J/Waypoint-Management-System)
